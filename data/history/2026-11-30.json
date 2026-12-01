@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-11-30",
-  "generated_at_ist": "2026-12-02T02:11:31+05:30",
+  "generated_at_ist": "2026-12-02T03:15:45+05:30",
   "india_equity": {
     "nifty50": {
       "close": 26150.55,
@@ -44,54 +44,54 @@
   },
   "us_equity": {
     "sp500": {
-      "close": 7413.05,
-      "pct_change": 0.93
+      "close": 7404.2,
+      "pct_change": 0.81
     },
     "dow": {
-      "close": 50982.19,
-      "pct_change": 0.31
+      "close": 50935.33,
+      "pct_change": 0.22
     },
     "nasdaq": {
-      "close": 24824.78,
-      "pct_change": 1.41
+      "close": 24800.05,
+      "pct_change": 1.31
     }
   },
   "india_debt": {
     "gsec_10y": {
       "yield": 7.31,
-      "bps_change": -2
+      "bps_change": 0
     },
     "us_10y": {
       "yield": 5.05,
-      "bps_change": 11
+      "bps_change": 0
     }
   },
   "commodities": {
     "gold_comex_usd_oz": {
-      "value": 3639.9,
-      "pct_change": -0.71
+      "value": 3630.4,
+      "pct_change": -0.97
     },
     "gold_mcx_inr_10g": {
-      "value": 108237,
-      "pct_change": -0.71,
+      "value": 107954,
+      "pct_change": -0.97,
       "note": "approx conversion, not exact MCX settlement"
     },
     "silver_comex_usd_oz": {
-      "value": 43.535,
-      "pct_change": 1.44
+      "value": 43.365,
+      "pct_change": 1.04
     },
     "silver_mcx_inr_kg": {
-      "value": 129457,
-      "pct_change": 1.44,
+      "value": 128951,
+      "pct_change": 1.04,
       "note": "approx conversion, not exact MCX settlement"
     },
     "brent_usd_bbl": {
-      "value": 91.96,
-      "pct_change": -3.87
+      "value": 91.9,
+      "pct_change": -3.93
     },
     "brent_mcx_inr_bbl": {
-      "value": 8505,
-      "pct_change": -3.87,
+      "value": 8500,
+      "pct_change": -3.93,
       "note": "approx conversion"
     },
     "wti_usd_bbl": {
@@ -99,38 +99,38 @@
       "pct_change": 4.66
     },
     "natgas_usd_mmbtu": {
-      "value": 3.517,
-      "pct_change": 3.96
+      "value": 3.521,
+      "pct_change": 4.08
     },
     "copper_usd_lb": {
-      "value": 5.591,
-      "pct_change": 2.36
+      "value": 5.589,
+      "pct_change": 2.33
     }
   },
   "crypto": {
     "bitcoin": {
-      "value": 60473.0,
-      "pct_change": 1.57,
+      "value": 60273.0,
+      "pct_change": 1.24,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1683.72,
-      "pct_change": 1.24,
+      "value": 1677.93,
+      "pct_change": 0.89,
       "pair": "ETH/USD"
     }
   },
   "currency": {
     "usd_inr": {
       "value": 92.49,
-      "change": 0.17
+      "change": 0.0
     },
     "eur_inr": {
-      "value": 100.47,
-      "pct_change": 1.71
+      "value": 100.44,
+      "pct_change": 1.68
     },
     "gbp_inr": {
-      "value": 120.35,
-      "pct_change": -1.2
+      "value": 120.36,
+      "pct_change": -1.19
     }
   },
   "rbi_policy": {
@@ -171,7 +171,7 @@
     "erp_pct": -2.57,
     "interpretation": "Negative equity risk premium — bonds are relatively more attractive than equities on this simple model"
   },
-  "summary": "Nifty 50 rose +2.12% to 26,150.55 on 2026-11-30; India 10Y G-Sec at 7.31%; rupee weakened to 92.490; Gold $3639.9/oz -0.71%; ERP -2.57% — bonds more attractive.",
+  "summary": "Nifty 50 rose +2.12% to 26,150.55 on 2026-11-30; India 10Y G-Sec at 7.31%; rupee weakened to 92.490; Gold $3630.4/oz -0.97%; ERP -2.57% — bonds more attractive.",
   "nifty_history": [
     {
       "d": "2026-10-15",
