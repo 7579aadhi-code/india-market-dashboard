@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-04T09:31:19+05:30",
+  "generated_at_ist": "2026-12-04T10:10:32+05:30",
   "as_of_date": "2026-12-04",
   "note": "All data via yfinance. Prices reflect last completed trading session for each exchange.",
   "regions": {
@@ -10,15 +10,15 @@
           "name": "Nikkei 225",
           "country": "Japan",
           "ticker": "^N225",
-          "close": 60494.0,
-          "pct_change": -1.81
+          "close": 60418.0,
+          "pct_change": -1.93
         },
         {
           "name": "Hang Seng",
           "country": "Hong Kong",
           "ticker": "^HSI",
-          "close": 22382.0,
-          "pct_change": -0.69
+          "close": 22400.0,
+          "pct_change": -0.61
         },
         {
           "name": "Shanghai Composite",
@@ -31,36 +31,36 @@
           "name": "KOSPI",
           "country": "South Korea",
           "ticker": "^KS11",
-          "close": 5388.88,
-          "pct_change": -2.34
+          "close": 5339.89,
+          "pct_change": -3.23
         },
         {
           "name": "S&P/ASX 200",
           "country": "Australia",
           "ticker": "^AXJO",
-          "close": 9165.7,
-          "pct_change": 0.48
+          "close": 9171.6,
+          "pct_change": 0.55
         },
         {
           "name": "Straits Times Index",
           "country": "Singapore",
           "ticker": "^STI",
-          "close": 5020.52,
+          "close": 5020.23,
           "pct_change": 0.11
         },
         {
           "name": "Taiwan TAIEX",
           "country": "Taiwan",
           "ticker": "^TWII",
-          "close": 41324.52,
-          "pct_change": -1.71
+          "close": 41197.33,
+          "pct_change": -2.01
         },
         {
           "name": "Jakarta Composite",
           "country": "Indonesia",
           "ticker": "^JKSE",
-          "close": 5386.0,
-          "pct_change": -0.5
+          "close": 5396.0,
+          "pct_change": -0.32
         }
       ]
     },
@@ -162,23 +162,23 @@
   "currencies": {
     "eurusd": {
       "pair": "EUR/USD",
-      "rate": 1.0817,
-      "pct_change": -0.25
+      "rate": 1.0814,
+      "pct_change": -0.28
     },
     "gbpusd": {
       "pair": "GBP/USD",
-      "rate": 1.2961,
-      "pct_change": -0.43
+      "rate": 1.2958,
+      "pct_change": -0.46
     },
     "usdjpy": {
       "pair": "USD/JPY",
-      "rate": 160.83,
-      "pct_change": 0.16
+      "rate": 160.87,
+      "pct_change": 0.18
     },
     "usdsgd": {
       "pair": "USD/SGD",
-      "rate": 1.295,
-      "pct_change": 0.09
+      "rate": 1.2955,
+      "pct_change": 0.13
     },
     "audusd": {
       "pair": "AUD/USD",
@@ -187,33 +187,33 @@
     },
     "usdcny": {
       "pair": "USD/CNY",
-      "rate": 6.6637,
-      "pct_change": 0.05
+      "rate": 6.6657,
+      "pct_change": 0.08
     },
     "usdkrw": {
       "pair": "USD/KRW",
-      "rate": 1315.68,
-      "pct_change": -0.75
+      "rate": 1317.14,
+      "pct_change": -0.64
     },
     "eurinr": {
       "pair": "EUR/INR",
-      "rate": 100.4,
-      "pct_change": -0.27
+      "rate": 100.48,
+      "pct_change": -0.19
     },
     "gbpinr": {
       "pair": "GBP/INR",
-      "rate": 120.34,
-      "pct_change": -0.58
+      "rate": 120.41,
+      "pct_change": -0.52
     },
     "jpyinr": {
       "pair": "JPY/INR",
-      "rate": 0.5772,
-      "pct_change": -0.01
+      "rate": 0.5774,
+      "pct_change": 0.03
     },
     "audinr": {
       "pair": "AUD/INR",
-      "rate": 61.35,
-      "pct_change": -0.5
+      "rate": 61.4,
+      "pct_change": -0.42
     }
   },
   "bond_yields": {
