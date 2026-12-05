@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-04T10:10:32+05:30",
-  "as_of_date": "2026-12-04",
+  "generated_at_ist": "2026-12-05T17:10:00+05:30",
+  "as_of_date": "2026-12-05",
   "note": "All data via yfinance. Prices reflect last completed trading session for each exchange.",
   "regions": {
     "asia_pacific": {
@@ -10,57 +10,57 @@
           "name": "Nikkei 225",
           "country": "Japan",
           "ticker": "^N225",
-          "close": 60418.0,
-          "pct_change": -1.93
+          "close": 59945.0,
+          "pct_change": -2.7
         },
         {
           "name": "Hang Seng",
           "country": "Hong Kong",
           "ticker": "^HSI",
-          "close": 22400.0,
-          "pct_change": -0.61
+          "close": 22273.0,
+          "pct_change": -1.17
         },
         {
           "name": "Shanghai Composite",
           "country": "China",
           "ticker": "000001.SS",
-          "close": 3641.17,
-          "pct_change": -0.62
+          "close": 3618.69,
+          "pct_change": -1.24
         },
         {
           "name": "KOSPI",
           "country": "South Korea",
           "ticker": "^KS11",
-          "close": 5339.89,
-          "pct_change": -3.23
+          "close": 5241.55,
+          "pct_change": -5.01
         },
         {
           "name": "S&P/ASX 200",
           "country": "Australia",
           "ticker": "^AXJO",
-          "close": 9171.6,
-          "pct_change": 0.55
+          "close": 9161.9,
+          "pct_change": 0.44
         },
         {
           "name": "Straits Times Index",
           "country": "Singapore",
           "ticker": "^STI",
-          "close": 5020.23,
-          "pct_change": 0.11
+          "close": 5008.41,
+          "pct_change": -0.13
         },
         {
           "name": "Taiwan TAIEX",
           "country": "Taiwan",
           "ticker": "^TWII",
-          "close": 41197.33,
-          "pct_change": -2.01
+          "close": 40963.46,
+          "pct_change": -2.57
         },
         {
           "name": "Jakarta Composite",
           "country": "Indonesia",
           "ticker": "^JKSE",
-          "close": 5396.0,
-          "pct_change": -0.32
+          "close": 5411.0,
+          "pct_change": -0.04
         }
       ]
     },
@@ -71,43 +71,43 @@
           "name": "FTSE 100",
           "country": "United Kingdom",
           "ticker": "^FTSE",
-          "close": 10926.0,
-          "pct_change": 0.02
+          "close": 10976.0,
+          "pct_change": 0.45
         },
         {
           "name": "DAX 40",
           "country": "Germany",
           "ticker": "^GDAXI",
-          "close": 25812.68,
-          "pct_change": 0.04
+          "close": 25917.05,
+          "pct_change": 0.4
         },
         {
           "name": "CAC 40",
           "country": "France",
           "ticker": "^FCHI",
-          "close": 8365.59,
-          "pct_change": 0.08
+          "close": 8347.4,
+          "pct_change": -0.22
         },
         {
           "name": "Euro Stoxx 50",
           "country": "Europe",
           "ticker": "^STOXX50E",
-          "close": 6221.01,
-          "pct_change": 0.17
+          "close": 6201.54,
+          "pct_change": -0.31
         },
         {
           "name": "IBEX 35",
           "country": "Spain",
           "ticker": "^IBEX",
-          "close": 19590.0,
-          "pct_change": -0.29
+          "close": 19466.0,
+          "pct_change": -0.63
         },
         {
           "name": "SMI",
           "country": "Switzerland",
           "ticker": "^SSMI",
-          "close": 15129.0,
-          "pct_change": -0.19
+          "close": 15175.0,
+          "pct_change": 0.3
         }
       ]
     },
@@ -118,43 +118,43 @@
           "name": "S&P 500",
           "country": "USA",
           "ticker": "^GSPC",
-          "close": 7405.98,
-          "pct_change": 0.06
+          "close": 7297.07,
+          "pct_change": -1.47
         },
         {
           "name": "Dow Jones",
           "country": "USA",
           "ticker": "^DJI",
-          "close": 51157.0,
-          "pct_change": -0.2
+          "close": 50761.0,
+          "pct_change": -0.77
         },
         {
           "name": "Nasdaq Composite",
           "country": "USA",
           "ticker": "^IXIC",
-          "close": 24773.02,
-          "pct_change": 0.34
+          "close": 24186.78,
+          "pct_change": -2.37
         },
         {
           "name": "Russell 2000",
           "country": "USA",
           "ticker": "^RUT",
-          "close": 2778.7,
-          "pct_change": -0.09
+          "close": 2772.91,
+          "pct_change": -0.21
         },
         {
           "name": "S&P/TSX",
           "country": "Canada",
           "ticker": "^GSPTSE",
-          "close": 35471.63,
-          "pct_change": 0.18
+          "close": 35458.8,
+          "pct_change": -0.04
         },
         {
           "name": "Bovespa",
           "country": "Brazil",
           "ticker": "^BVSP",
-          "close": 170703.0,
-          "pct_change": -1.11
+          "close": 170285.0,
+          "pct_change": -0.24
         }
       ]
     }
@@ -162,86 +162,86 @@
   "currencies": {
     "eurusd": {
       "pair": "EUR/USD",
-      "rate": 1.0814,
-      "pct_change": -0.28
+      "rate": 1.0813,
+      "pct_change": -0.29
     },
     "gbpusd": {
       "pair": "GBP/USD",
-      "rate": 1.2958,
-      "pct_change": -0.46
+      "rate": 1.2966,
+      "pct_change": -0.39
     },
     "usdjpy": {
       "pair": "USD/JPY",
-      "rate": 160.87,
-      "pct_change": 0.18
+      "rate": 160.93,
+      "pct_change": 0.22
     },
     "usdsgd": {
       "pair": "USD/SGD",
-      "rate": 1.2955,
-      "pct_change": 0.13
+      "rate": 1.2951,
+      "pct_change": 0.08
     },
     "audusd": {
       "pair": "AUD/USD",
-      "rate": 0.6609,
-      "pct_change": -0.4
+      "rate": 0.6586,
+      "pct_change": -0.52
     },
     "usdcny": {
       "pair": "USD/CNY",
-      "rate": 6.6657,
-      "pct_change": 0.08
+      "rate": 6.6693,
+      "pct_change": 0.14
     },
     "usdkrw": {
       "pair": "USD/KRW",
-      "rate": 1317.14,
-      "pct_change": -0.64
+      "rate": 1322.7,
+      "pct_change": 0.48
     },
     "eurinr": {
       "pair": "EUR/INR",
-      "rate": 100.48,
-      "pct_change": -0.19
+      "rate": 100.65,
+      "pct_change": 0.25
     },
     "gbpinr": {
       "pair": "GBP/INR",
-      "rate": 120.41,
-      "pct_change": -0.52
+      "rate": 120.74,
+      "pct_change": 0.91
     },
     "jpyinr": {
       "pair": "JPY/INR",
-      "rate": 0.5774,
-      "pct_change": 0.03
+      "rate": 0.5775,
+      "pct_change": 0.04
     },
     "audinr": {
       "pair": "AUD/INR",
-      "rate": 61.4,
-      "pct_change": -0.42
+      "rate": 61.21,
+      "pct_change": -0.46
     }
   },
   "bond_yields": {
     "us_2y": {
       "name": "US 2Y Treasury",
-      "yield": 4.21,
+      "yield": 4.22,
       "bps_change": null
     },
     "us_10y": {
       "name": "US 10Y Treasury",
-      "yield": 5.08,
+      "yield": 5.02,
       "bps_change": null
     },
     "us_30y": {
       "name": "US 30Y Treasury",
-      "yield": 5.42,
+      "yield": 5.38,
       "bps_change": null
     }
   },
   "volatility": {
     "us_vix": {
-      "value": 18.46,
-      "pct_change": 0.44,
+      "value": 21.67,
+      "pct_change": 17.39,
       "name": "CBOE VIX"
     },
     "us_vxn": {
-      "value": 26.46,
-      "pct_change": 0.0,
+      "value": 30.33,
+      "pct_change": 14.63,
       "name": "Nasdaq VXN"
     }
   }
