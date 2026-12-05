@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-04",
-  "generated_at_ist": "2026-12-05T17:09:59+05:30",
+  "generated_at_ist": "2026-12-05T17:53:14+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25698.9,
@@ -59,11 +59,11 @@
   "india_debt": {
     "gsec_10y": {
       "yield": 7.35,
-      "bps_change": 5
+      "bps_change": 0
     },
     "us_10y": {
       "yield": 5.02,
-      "bps_change": -6
+      "bps_change": 0
     }
   },
   "commodities": {
@@ -109,20 +109,20 @@
   },
   "crypto": {
     "bitcoin": {
-      "value": 43902.0,
-      "pct_change": -3.21,
+      "value": 42530.0,
+      "pct_change": -6.24,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1400.92,
-      "pct_change": -0.81,
+      "value": 1337.35,
+      "pct_change": -5.31,
       "pair": "ETH/USD"
     }
   },
   "currency": {
     "usd_inr": {
       "value": 92.98,
-      "change": 0.042
+      "change": 0.0
     },
     "eur_inr": {
       "value": 100.65,
