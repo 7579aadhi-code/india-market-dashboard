@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-04",
-  "generated_at_ist": "2026-12-05T17:53:14+05:30",
+  "generated_at_ist": "2026-12-06T17:06:34+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25698.9,
@@ -77,12 +77,12 @@
       "note": "approx conversion, not exact MCX settlement"
     },
     "silver_comex_usd_oz": {
-      "value": 45.683,
-      "pct_change": -0.53
+      "value": 46.123,
+      "pct_change": 0.43
     },
     "silver_mcx_inr_kg": {
-      "value": 136564,
-      "pct_change": -0.53,
+      "value": 137879,
+      "pct_change": 0.43,
       "note": "approx conversion, not exact MCX settlement"
     },
     "brent_usd_bbl": {
@@ -103,19 +103,19 @@
       "pct_change": -2.05
     },
     "copper_usd_lb": {
-      "value": 5.578,
-      "pct_change": -0.71
+      "value": 5.655,
+      "pct_change": 0.66
     }
   },
   "crypto": {
     "bitcoin": {
-      "value": 42530.0,
-      "pct_change": -6.24,
+      "value": 44989.0,
+      "pct_change": 4.58,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1337.35,
-      "pct_change": -5.31,
+      "value": 1404.05,
+      "pct_change": 5.74,
       "pair": "ETH/USD"
     }
   },
