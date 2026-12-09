@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-12-08T14:46:12.065114+00:00",
+  "generated_at_utc": "2026-12-09T16:14:47.389471+00:00",
   "source": "morningstar.com (scraped, best-effort secondary check \u2014 see script docstring for known limitations)",
   "results": {
     "sp500": {
       "label": "S&P 500",
-      "morningstar_price": 7257.83,
+      "morningstar_price": 7261.79,
       "status": "ok",
-      "primary_value": 7256.53,
-      "delta_pct_vs_primary": 0.018,
+      "primary_value": 7265.08,
+      "delta_pct_vs_primary": -0.045,
       "flag": "consistent"
     },
     "dow": {
       "label": "Dow Jones",
-      "morningstar_price": 50565.84,
+      "morningstar_price": 50724.62,
       "status": "ok",
-      "primary_value": 50547.63,
-      "delta_pct_vs_primary": 0.036,
+      "primary_value": 50749.31,
+      "delta_pct_vs_primary": -0.049,
       "flag": "consistent"
     },
     "nasdaq": {
       "label": "Nasdaq Composite",
-      "morningstar_price": 24015.56,
+      "morningstar_price": 24100.48,
       "status": "ok",
-      "primary_value": 24014.5,
-      "delta_pct_vs_primary": 0.004,
+      "primary_value": 24111.61,
+      "delta_pct_vs_primary": -0.046,
       "flag": "consistent"
     },
     "ftse100": {
       "label": "FTSE 100",
-      "morningstar_price": 10967.45,
+      "morningstar_price": 11011.24,
       "status": "ok",
       "primary_value": null,
       "delta_pct_vs_primary": null,
