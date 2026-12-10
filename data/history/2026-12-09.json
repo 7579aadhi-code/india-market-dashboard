@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-09",
-  "generated_at_ist": "2026-12-09T22:39:12+05:30",
+  "generated_at_ist": "2026-12-11T00:12:22+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25963.35,
@@ -9,8 +9,8 @@
       "wk52_low": 22179.9
     },
     "sensex": {
-      "close": 84492.79,
-      "pct_change": 0.1
+      "close": 84512.45,
+      "pct_change": 0.13
     },
     "midcap150": {
       "close": 22965.2,
@@ -23,19 +23,19 @@
   },
   "valuation": {
     "large_cap": {
-      "pe": 21.15,
-      "pb": 3.19,
-      "div_yield": 1.31,
+      "pe": 20.95,
+      "pb": 3.16,
+      "div_yield": 1.33,
       "verdict": "Fairly Valued"
     },
     "mid_cap": {
-      "pe": 28.51,
+      "pe": 28.29,
       "pb": 4.78,
       "div_yield": 0.66,
       "verdict": "Fairly Valued"
     },
     "small_cap": {
-      "pe": 32.95,
+      "pe": 32.73,
       "pb": 3.68,
       "div_yield": null,
       "verdict": "Overvalued",
@@ -44,93 +44,93 @@
   },
   "us_equity": {
     "sp500": {
-      "close": 7240.09,
-      "pct_change": -0.23
+      "close": 7065.9,
+      "pct_change": -2.65
     },
     "dow": {
-      "close": 50620.48,
-      "pct_change": -0.23
+      "close": 49305.2,
+      "pct_change": -2.82
     },
     "nasdaq": {
-      "close": 23978.62,
-      "pct_change": -0.2
+      "close": 23390.36,
+      "pct_change": -2.8
     }
   },
   "india_debt": {
     "gsec_10y": {
-      "yield": 7.27,
-      "bps_change": 2
+      "yield": 7.26,
+      "bps_change": 0
     },
     "us_10y": {
-      "yield": 4.96,
-      "bps_change": -2
+      "yield": 4.92,
+      "bps_change": 0
     }
   },
   "commodities": {
     "gold_comex_usd_oz": {
-      "value": 3811.4,
-      "pct_change": 0.38
+      "value": 3743.7,
+      "pct_change": -1.53
     },
     "gold_mcx_inr_10g": {
-      "value": 113259,
-      "pct_change": 0.38,
+      "value": 111524,
+      "pct_change": -1.53,
       "note": "approx conversion, not exact MCX settlement"
     },
     "silver_comex_usd_oz": {
-      "value": 45.965,
-      "pct_change": 2.32
+      "value": 44.205,
+      "pct_change": -2.78
     },
     "silver_mcx_inr_kg": {
-      "value": 136589,
-      "pct_change": 2.32,
+      "value": 131686,
+      "pct_change": -2.78,
       "note": "approx conversion, not exact MCX settlement"
     },
     "brent_usd_bbl": {
-      "value": 87.86,
-      "pct_change": -3.18
+      "value": 89.85,
+      "pct_change": 0.17
     },
     "brent_mcx_inr_bbl": {
-      "value": 8121,
-      "pct_change": -3.18,
+      "value": 8325,
+      "pct_change": 0.17,
       "note": "approx conversion"
     },
     "wti_usd_bbl": {
-      "value": 82.1,
-      "pct_change": -0.23
+      "value": 81.9,
+      "pct_change": -0.13
     },
     "natgas_usd_mmbtu": {
-      "value": 3.619,
-      "pct_change": 0.33
+      "value": 3.961,
+      "pct_change": 8.58
     },
     "copper_usd_lb": {
-      "value": 5.662,
-      "pct_change": 2.9
+      "value": 5.54,
+      "pct_change": -0.69
     }
   },
   "crypto": {
     "bitcoin": {
-      "value": 50812.0,
-      "pct_change": 7.43,
+      "value": 47402.0,
+      "pct_change": -5.99,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1509.46,
-      "pct_change": 5.64,
+      "value": 1462.24,
+      "pct_change": -3.14,
       "pair": "ETH/USD"
     }
   },
   "currency": {
     "usd_inr": {
-      "value": 92.427,
-      "change": -0.098
+      "value": 92.657,
+      "change": 0.0
     },
     "eur_inr": {
-      "value": 100.58,
-      "pct_change": -0.15
+      "value": 100.05,
+      "pct_change": -0.41
     },
     "gbp_inr": {
-      "value": 120.57,
-      "pct_change": 0.05
+      "value": 119.95,
+      "pct_change": -0.4
     }
   },
   "rbi_policy": {
@@ -142,36 +142,36 @@
     "_source": "hardcoded_fallback_Jun2026"
   },
   "fii_dii": {
-    "date": "09-Dec-2026",
-    "fii_net_cr": 3412.23,
-    "fii_buy_cr": 21051.96,
-    "fii_sell_cr": 17639.73,
-    "dii_net_cr": -654.44,
-    "dii_buy_cr": 14969.54,
-    "dii_sell_cr": 15623.98
+    "date": "10-Dec-2026",
+    "fii_net_cr": 4985.56,
+    "fii_buy_cr": 19896.43,
+    "fii_sell_cr": 14910.87,
+    "dii_net_cr": 3944.39,
+    "dii_buy_cr": 18962.28,
+    "dii_sell_cr": 15017.89
   },
   "india_vix": {
-    "value": 14.43,
-    "pct_change": -0.0,
+    "value": 14.45,
+    "pct_change": 0.14,
     "wk52_high": 28.91,
     "wk52_low": 8.86
   },
   "buffett_indicator": {
     "bse_mcap_lakh_cr": 509.59,
-    "bse_mcap_usd_tn": 5.51,
+    "bse_mcap_usd_tn": 5.5,
     "india_gdp_usd_tn": 4.15,
-    "ratio_pct": 132.8,
+    "ratio_pct": 132.5,
     "verdict": "Overvalued",
     "note": "BSE mcap estimated proportionally from prior session scaled by Nifty move; India GDP carried from last manual figure"
   },
   "beer_model": {
-    "earnings_yield_pct": 4.73,
-    "gsec_10y_pct": 7.27,
-    "beer_ratio": 1.54,
-    "erp_pct": -2.54,
+    "earnings_yield_pct": 4.77,
+    "gsec_10y_pct": 7.26,
+    "beer_ratio": 1.52,
+    "erp_pct": -2.49,
     "interpretation": "Negative equity risk premium — bonds are relatively more attractive than equities on this simple model"
   },
-  "summary": "Nifty 50 rose +0.11% to 25,963.35 on 2026-12-09; India 10Y G-Sec at 7.27%; rupee firmed to 92.427; Gold $3811.4/oz +0.38%; ERP -2.54% — bonds more attractive.",
+  "summary": "Nifty 50 rose +0.11% to 25,963.35 on 2026-12-09; India 10Y G-Sec at 7.26%; rupee weakened to 92.657; Gold $3743.7/oz -1.53%; ERP -2.49% — bonds more attractive.",
   "nifty_history": [
     {
       "d": "2026-10-27",
