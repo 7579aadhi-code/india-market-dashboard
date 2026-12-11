@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-12T00:42:00+05:30",
+  "generated_at_ist": "2026-12-12T01:26:41+05:30",
   "as_of_date": "2026-12-12",
   "note": "All data via yfinance. Prices reflect last completed trading session for each exchange.",
   "regions": {
@@ -118,43 +118,43 @@
           "name": "S&P 500",
           "country": "USA",
           "ticker": "^GSPC",
-          "close": 7092.46,
-          "pct_change": 0.65
+          "close": 7080.81,
+          "pct_change": 0.49
         },
         {
           "name": "Dow Jones",
           "country": "USA",
           "ticker": "^DJI",
-          "close": 49212.0,
-          "pct_change": 0.13
+          "close": 49125.0,
+          "pct_change": -0.05
         },
         {
           "name": "Nasdaq Composite",
           "country": "USA",
           "ticker": "^IXIC",
-          "close": 23619.04,
-          "pct_change": 1.22
+          "close": 23591.97,
+          "pct_change": 1.1
         },
         {
           "name": "Russell 2000",
           "country": "USA",
           "ticker": "^RUT",
-          "close": 2660.0,
-          "pct_change": 0.26
+          "close": 2654.02,
+          "pct_change": 0.04
         },
         {
           "name": "S&P/TSX",
           "country": "Canada",
           "ticker": "^GSPTSE",
-          "close": 34779.82,
-          "pct_change": -0.19
+          "close": 34693.19,
+          "pct_change": -0.44
         },
         {
           "name": "Bovespa",
           "country": "Brazil",
           "ticker": "^BVSP",
-          "close": 165886.0,
-          "pct_change": 0.19
+          "close": 166006.0,
+          "pct_change": 0.27
         }
       ]
     }
@@ -162,23 +162,23 @@
   "currencies": {
     "eurusd": {
       "pair": "EUR/USD",
-      "rate": 1.0785,
-      "pct_change": -0.98
+      "rate": 1.0784,
+      "pct_change": -0.99
     },
     "gbpusd": {
       "pair": "GBP/USD",
-      "rate": 1.2915,
-      "pct_change": -1.04
+      "rate": 1.2913,
+      "pct_change": -1.05
     },
     "usdjpy": {
       "pair": "USD/JPY",
-      "rate": 161.38,
-      "pct_change": 0.18
+      "rate": 161.41,
+      "pct_change": 0.2
     },
     "usdsgd": {
       "pair": "USD/SGD",
-      "rate": 1.2972,
-      "pct_change": 0.45
+      "rate": 1.2974,
+      "pct_change": 0.46
     },
     "audusd": {
       "pair": "AUD/USD",
@@ -192,28 +192,28 @@
     },
     "usdkrw": {
       "pair": "USD/KRW",
-      "rate": 1325.66,
-      "pct_change": 0.65
+      "rate": 1325.21,
+      "pct_change": 0.62
     },
     "eurinr": {
       "pair": "EUR/INR",
-      "rate": 99.57,
-      "pct_change": -1.08
+      "rate": 99.56,
+      "pct_change": -1.09
     },
     "gbpinr": {
       "pair": "GBP/INR",
-      "rate": 119.21,
-      "pct_change": -1.2
+      "rate": 119.2,
+      "pct_change": -1.21
     },
     "jpyinr": {
       "pair": "JPY/INR",
-      "rate": 0.5719,
-      "pct_change": -0.31
+      "rate": 0.5718,
+      "pct_change": -0.33
     },
     "audinr": {
       "pair": "AUD/INR",
-      "rate": 60.25,
-      "pct_change": -1.24
+      "rate": 60.24,
+      "pct_change": -1.25
     }
   },
   "bond_yields": {
@@ -229,19 +229,19 @@
     },
     "us_30y": {
       "name": "US 30Y Treasury",
-      "yield": 5.28,
+      "yield": 5.27,
       "bps_change": null
     }
   },
   "volatility": {
     "us_vix": {
-      "value": 22.82,
-      "pct_change": -13.0,
+      "value": 23.22,
+      "pct_change": -11.48,
       "name": "CBOE VIX"
     },
     "us_vxn": {
-      "value": 30.63,
-      "pct_change": -10.28,
+      "value": 30.76,
+      "pct_change": -9.9,
       "name": "Nasdaq VXN"
     }
   }
