@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-13T22:43:49+05:30",
+  "generated_at_ist": "2026-12-13T23:40:43+05:30",
   "as_of_date": "2026-12-13",
   "note": "All data via yfinance. Prices reflect last completed trading session for each exchange.",
   "regions": {
@@ -182,18 +182,18 @@
     },
     "audusd": {
       "pair": "AUD/USD",
-      "rate": 0.6526,
-      "pct_change": 0.51
+      "rate": 0.6524,
+      "pct_change": 0.48
     },
     "usdcny": {
       "pair": "USD/CNY",
-      "rate": 6.6723,
-      "pct_change": -0.09
+      "rate": 6.6803,
+      "pct_change": 0.03
     },
     "usdkrw": {
       "pair": "USD/KRW",
-      "rate": 1323.7,
-      "pct_change": -0.17
+      "rate": 1324.97,
+      "pct_change": -0.07
     },
     "eurinr": {
       "pair": "EUR/INR",
@@ -202,8 +202,8 @@
     },
     "gbpinr": {
       "pair": "GBP/INR",
-      "rate": 119.42,
-      "pct_change": -0.25
+      "rate": 119.28,
+      "pct_change": -0.37
     },
     "jpyinr": {
       "pair": "JPY/INR",
@@ -212,8 +212,8 @@
     },
     "audinr": {
       "pair": "AUD/INR",
-      "rate": 60.28,
-      "pct_change": 0.21
+      "rate": 60.22,
+      "pct_change": 0.11
     }
   },
   "bond_yields": {
