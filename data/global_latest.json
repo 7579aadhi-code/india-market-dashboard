@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-16T04:19:36+05:30",
+  "generated_at_ist": "2026-12-16T05:06:21+05:30",
   "as_of_date": "2026-12-16",
   "note": "All data via yfinance. Prices reflect last completed trading session for each exchange.",
   "regions": {
@@ -38,8 +38,8 @@
           "name": "S&P/ASX 200",
           "country": "Australia",
           "ticker": "^AXJO",
-          "close": 8838.3,
-          "pct_change": -0.31
+          "close": 8734.9,
+          "pct_change": -1.48
         },
         {
           "name": "Straits Times Index",
@@ -78,36 +78,36 @@
           "name": "DAX 40",
           "country": "Germany",
           "ticker": "^GDAXI",
-          "close": 25141.77,
-          "pct_change": -0.85
+          "close": 25358.32,
+          "pct_change": 0.17
         },
         {
           "name": "CAC 40",
           "country": "France",
           "ticker": "^FCHI",
-          "close": 8124.02,
-          "pct_change": -1.12
+          "close": 8216.08,
+          "pct_change": -0.17
         },
         {
           "name": "Euro Stoxx 50",
           "country": "Europe",
           "ticker": "^STOXX50E",
-          "close": 6008.3,
-          "pct_change": -1.1
+          "close": 6075.15,
+          "pct_change": -0.0
         },
         {
           "name": "IBEX 35",
           "country": "Spain",
           "ticker": "^IBEX",
-          "close": 18878.0,
-          "pct_change": -0.74
+          "close": null,
+          "pct_change": null
         },
         {
           "name": "SMI",
           "country": "Switzerland",
           "ticker": "^SSMI",
-          "close": 14753.0,
-          "pct_change": -0.55
+          "close": 14834.0,
+          "pct_change": -0.23
         }
       ]
     },
@@ -162,28 +162,28 @@
   "currencies": {
     "eurusd": {
       "pair": "EUR/USD",
-      "rate": 1.0767,
-      "pct_change": -0.17
+      "rate": 1.0765,
+      "pct_change": -0.18
     },
     "gbpusd": {
       "pair": "GBP/USD",
-      "rate": 1.2849,
-      "pct_change": -0.53
+      "rate": 1.2845,
+      "pct_change": -0.56
     },
     "usdjpy": {
       "pair": "USD/JPY",
-      "rate": 161.75,
-      "pct_change": 0.21
+      "rate": 161.76,
+      "pct_change": 0.22
     },
     "usdsgd": {
       "pair": "USD/SGD",
-      "rate": 1.2994,
-      "pct_change": 0.21
+      "rate": 1.3001,
+      "pct_change": 0.27
     },
     "audusd": {
       "pair": "AUD/USD",
-      "rate": 0.644,
-      "pct_change": -1.28
+      "rate": 0.6435,
+      "pct_change": -1.35
     },
     "usdcny": {
       "pair": "USD/CNY",
@@ -192,8 +192,8 @@
     },
     "usdkrw": {
       "pair": "USD/KRW",
-      "rate": 1340.01,
-      "pct_change": 1.26
+      "rate": 1339.43,
+      "pct_change": 1.22
     },
     "eurinr": {
       "pair": "EUR/INR",
@@ -207,13 +207,13 @@
     },
     "jpyinr": {
       "pair": "JPY/INR",
-      "rate": 0.5676,
-      "pct_change": 2.22
+      "rate": 0.5685,
+      "pct_change": 2.38
     },
     "audinr": {
       "pair": "AUD/INR",
-      "rate": 59.2,
-      "pct_change": 1.31
+      "rate": 59.19,
+      "pct_change": 1.3
     }
   },
   "bond_yields": {
