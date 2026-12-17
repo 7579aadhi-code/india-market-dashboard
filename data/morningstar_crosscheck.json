@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T09:28:56.782986+00:00",
+  "generated_at_utc": "2026-12-17T10:17:16.146078+00:00",
   "source": "morningstar.com (scraped, best-effort secondary check \u2014 see script docstring for known limitations)",
   "results": {
     "sp500": {
@@ -28,7 +28,7 @@
     },
     "ftse100": {
       "label": "FTSE 100",
-      "morningstar_price": 10521.3,
+      "morningstar_price": 10529.64,
       "status": "ok",
       "primary_value": null,
       "delta_pct_vs_primary": null,
