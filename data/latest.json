@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-18",
-  "generated_at_ist": "2026-12-19T14:28:56+05:30",
+  "generated_at_ist": "2026-12-19T15:00:47+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25728.55,
@@ -63,7 +63,7 @@
     },
     "us_10y": {
       "yield": 4.98,
-      "bps_change": 1
+      "bps_change": 0
     }
   },
   "commodities": {
@@ -109,20 +109,20 @@
   },
   "crypto": {
     "bitcoin": {
-      "value": 46970.0,
-      "pct_change": 2.77,
+      "value": 46982.0,
+      "pct_change": 2.8,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1565.83,
-      "pct_change": 3.37,
+      "value": 1566.92,
+      "pct_change": 3.44,
       "pair": "ETH/USD"
     }
   },
   "currency": {
     "usd_inr": {
       "value": 92.31,
-      "change": -0.03
+      "change": 0.0
     },
     "eur_inr": {
       "value": 98.44,
@@ -171,7 +171,7 @@
     "erp_pct": -2.48,
     "interpretation": "Negative equity risk premium — bonds are relatively more attractive than equities on this simple model"
   },
-  "summary": "Nifty 50 rose +0.27% to 25,728.55 on 2026-12-18; India 10Y G-Sec at 7.25%; rupee firmed to 92.310; Gold $3677.9/oz -1.52%; ERP -2.48% — bonds more attractive.",
+  "summary": "Nifty 50 rose +0.27% to 25,728.55 on 2026-12-18; India 10Y G-Sec at 7.25%; rupee weakened to 92.310; Gold $3677.9/oz -1.52%; ERP -2.48% — bonds more attractive.",
   "nifty_history": [
     {
       "d": "2026-11-05",
