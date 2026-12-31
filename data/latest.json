@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-31",
-  "generated_at_ist": "2026-12-31T15:55:49+05:30",
+  "generated_at_ist": "2026-12-31T16:54:30+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25309.9,
@@ -109,13 +109,13 @@
   },
   "crypto": {
     "bitcoin": {
-      "value": 50760.0,
-      "pct_change": 1.65,
+      "value": 51019.0,
+      "pct_change": 2.16,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1630.2,
-      "pct_change": 2.24,
+      "value": 1639.02,
+      "pct_change": 2.79,
       "pair": "ETH/USD"
     }
   },
@@ -125,8 +125,8 @@
       "change": -0.215
     },
     "eur_inr": {
-      "value": 99.06,
-      "pct_change": -0.31
+      "value": 99.02,
+      "pct_change": -0.35
     },
     "gbp_inr": {
       "value": 118.78,
