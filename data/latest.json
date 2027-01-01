@@ -1,6 +1,6 @@
 {
   "as_of_date": "2027-01-01",
-  "generated_at_ist": "2027-01-01T16:20:33+05:30",
+  "generated_at_ist": "2027-01-01T17:07:26+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25275.5,
@@ -9,8 +9,8 @@
       "wk52_low": 22179.9
     },
     "sensex": {
-      "close": 82154.55,
-      "pct_change": -0.12
+      "close": 82228.83,
+      "pct_change": -0.02
     },
     "midcap150": {
       "close": 22262.35,
@@ -109,13 +109,13 @@
   },
   "crypto": {
     "bitcoin": {
-      "value": 49460.0,
-      "pct_change": 0.28,
+      "value": 49470.0,
+      "pct_change": 0.3,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1614.23,
-      "pct_change": 1.04,
+      "value": 1613.23,
+      "pct_change": 0.98,
       "pair": "ETH/USD"
     }
   },
