@@ -1,6 +1,6 @@
 {
   "as_of_date": "2027-01-01",
-  "generated_at_ist": "2027-01-02T15:33:01+05:30",
+  "generated_at_ist": "2027-01-02T16:11:28+05:30",
   "india_equity": {
     "nifty50": {
       "close": 25275.5,
@@ -109,20 +109,20 @@
   },
   "crypto": {
     "bitcoin": {
-      "value": 46913.0,
-      "pct_change": -0.91,
+      "value": 47095.0,
+      "pct_change": -0.53,
       "pair": "BTC/USD"
     },
     "ethereum": {
-      "value": 1520.11,
-      "pct_change": -1.85,
+      "value": 1524.48,
+      "pct_change": -1.57,
       "pair": "ETH/USD"
     }
   },
   "currency": {
     "usd_inr": {
       "value": 93.55,
-      "change": -0.005
+      "change": 0.0
     },
     "eur_inr": {
       "value": 98.6,
@@ -137,13 +137,13 @@
     "repo_rate": 6.0
   },
   "fii_dii": {
-    "date": "31-Dec-2026",
-    "fii_net_cr": 1492.62,
-    "fii_buy_cr": 8812.41,
-    "fii_sell_cr": 7319.79,
-    "dii_net_cr": 1282.5,
-    "dii_buy_cr": 14878.33,
-    "dii_sell_cr": 13595.83
+    "date": "01-Jan-2027",
+    "fii_net_cr": -683.65,
+    "fii_buy_cr": 1312.25,
+    "fii_sell_cr": 1995.9,
+    "dii_net_cr": -1215.61,
+    "dii_buy_cr": 9280.52,
+    "dii_sell_cr": 10496.13
   },
   "india_vix": {
     "value": 13.37,
@@ -166,7 +166,7 @@
     "erp_pct": -2.45,
     "interpretation": "Negative equity risk premium — bonds are relatively more attractive than equities on this simple model"
   },
-  "summary": "Nifty 50 fell -0.14% to 25,275.50 on 2027-01-01; India 10Y G-Sec at 7.3%; rupee firmed to 93.550; Gold $None/oz N/A; ERP -2.45% — bonds more attractive.",
+  "summary": "Nifty 50 fell -0.14% to 25,275.50 on 2027-01-01; India 10Y G-Sec at 7.3%; rupee weakened to 93.550; Gold $None/oz N/A; ERP -2.45% — bonds more attractive.",
   "nifty_history": [
     {
       "d": "2026-11-19",
